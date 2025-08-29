@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">WishKey</string>
+    <string name="heading_name">ISA Server Room Digital Key Locker</string>
+    <string name="Sub_heading">WELCOME Kuntal Chakraborty to our Digital Key Management Locker</string>
+    <string name="selected_item">Selected item:</string>
+    <string name="thank_you">Thank You!</string>
+    <string name="close_door">Please Collect your choice key</string>
+    <string name="do_text">Ensure you have access to Server Room and Digital Key Locker.\nSelect only required Rack key(s)\nSubmit the key(s) back upon completion of activity\nEnsure Digital Key Locker door is closed post rack key collection/submission\nEnsure Rack is fully locked before deposit the key back to Digital Key Locker</string>
+    <string name="dont_text">Do NOT carry the rack key outside the Server Room\nDo NOT tamper HID reader or Digital Key Locker\nDo NOT tamper/misplace smart key tag</string>
+    <string name="employee_name">Abhinesh</string>
+    <string name="editText_text">0123456789qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM</string>
+    <string name="isa_room_digital_key_locker">ISA Room Digital Key Locker</string>
+    <string name="confirm_the_rack_number">Confirm the Rack Number</string>
+    <string name="you_have_selected_rack_number">You have selected Rack Number -</string>
+    <string name="submit">Submit</string>
+    <string name="confirm">Confirm</string>
+    <string name="for_using_isa_server_room_digital_key_locker">For using ISA Server Room Digital Key Locker</string>
+    <string name="please_close_the_digital_key_locker">Please close the Digital Key Locker</string>
+    <string name="unusual_activity_detected">Unusual Activity Detected</string>
+    <string name="please_collect_the_key_in_the_assigned_position_and_close_the_door">Please collect keys %s from the assigned position and close the door</string>
+    <string name="please_wait_while_we_are_processing">Please wait while we are processing...</string>
+    <string name="security_alert_unauthorized_activity_detected_on_your_account_hence_account_has_been_suspended">Security Alert:Unauthorized activity detected on your account.Hence account may get suspended.</string>
+    <string name="activate">Activate</string>
+    <string-array name="Languages">
+        <item>— Please Select —</item>
+        <item>Troubleshoot</item>
+        <item>Installation</item>
+        <item>Decommision</item>
+        <item>Mainteanance</item>
+    </string-array>
+</resources>

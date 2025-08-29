@@ -1,0 +1,779 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".UiActivities.InvalidUser">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="#FFFFFF"
+        app:layout_constraintTop_toTopOf="parent"
+        >
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/mytoolbar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:backgroundTint="#FFFFFF"
+            android:theme="?attr/actionBarTheme"
+            app:title="" >
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:id="@+id/imageView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:src="@mipmap/ic_fwd"
+                    />
+
+                <View
+                    android:layout_width="2dp"
+                    android:layout_height="match_parent"
+                    android:layout_toEndOf="@id/imageView"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:background="#E5E5E5"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:id="@+id/view"
+
+                    />
+
+                <TextView
+                    android:id="@+id/textView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_toEndOf="@id/view"
+                    android:layout_centerVertical="true"
+                    android:text="@string/heading_name"
+                    android:textColor="#36313B"
+                    android:textSize="28sp"
+                    android:fontFamily="@font/graphikregular" />
+
+                <TextView
+                    android:id="@+id/signOut1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:paddingStart="20dp"
+                    android:paddingEnd="20dp"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="10dp"
+                    android:background="@drawable/button_rounded_corners"
+                    android:text="Exit"
+                    android:textColor="#ffff"
+                    android:textSize="20sp"
+                    android:textAlignment="center"
+                    />
+            </RelativeLayout>
+
+
+
+
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:id="@+id/textView4"
+        android:layout_marginTop="90dp"
+        android:layout_width="match_parent"
+        android:layout_height="86dp"
+        android:background="#36313B"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/appBarLayout"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="DuplicateIds">
+
+        <View
+            android:id="@+id/view1"
+            android:layout_width="10dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="62dp"
+            android:background="@color/colorPrimary"
+            android:paddingTop="30dp"
+            android:paddingBottom="30dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textViewKeys"
+            android:layout_width="match_parent"
+            android:layout_height="35dp"
+            android:fontFamily="@font/graphikregular"
+            android:gravity="center"
+            android:text="Maintanence Mode"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="50dp"
+        android:background="@color/light_grey"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView4">
+        <TextView
+            android:id="@+id/doorOpen"
+            android:layout_width="350dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="70dp"
+            android:background="@drawable/button_design"
+            android:gravity="center"
+            android:paddingLeft="20dp"
+            android:text="Door Open"
+            android:textAlignment="gravity"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:fontFamily="@font/graphikregular"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="RtlCompat" />
+
+<!--        <TextView-->
+<!--            android:id="@+id/openAll"-->
+<!--            android:layout_width="350dp"-->
+<!--            android:layout_height="50dp"-->
+<!--            android:layout_marginTop="100dp"-->
+<!--            android:background="@drawable/button_design"-->
+<!--            android:gravity="center"-->
+<!--            android:paddingLeft="20dp"-->
+<!--            android:text="Open All Racks"-->
+<!--            android:textAlignment="gravity"-->
+<!--            android:textColor="#FFFFFF"-->
+<!--            android:textSize="28sp"-->
+<!--            android:fontFamily="@font/graphikregular"-->
+<!--            app:layout_constraintEnd_toEndOf="parent"-->
+<!--            app:layout_constraintStart_toStartOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="parent"-->
+<!--            tools:ignore="RtlCompat" />-->
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <TextView
+        android:id="@+id/textView1"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginTop="340dp"
+        android:layout_marginStart="9dp"
+        android:layout_marginEnd="10dp"
+        android:background="@color/light_grey"
+        android:gravity="center"
+        android:paddingLeft="5dp"
+        android:text="Select the Rack Number Key to Open"
+        android:textAlignment="gravity"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:textSize="30sp"
+        android:fontFamily="@font/graphikregular"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="RtlCompat" />
+    <View
+        android:layout_width="520dp"
+        android:layout_height="2dp"
+        android:background="@color/black"
+        app:layout_constraintEnd_toEndOf="@+id/textView1"
+        app:layout_constraintStart_toStartOf="@+id/textView1"
+        app:layout_constraintTop_toBottomOf="@+id/textView1"/>
+
+
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayoutKeysSignIn"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="50dp"
+        android:layout_marginTop="20dp"
+        android:background="#F8F8F8"
+        android:visibility="visible"
+        tools:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView1">
+
+
+        <TextView
+            android:id="@+id/oneBtnDeposit"
+            android:layout_width="123dp"
+            android:layout_height="113dp"
+            android:background="@drawable/ic_available"
+            android:fontFamily="@font/graphikmedium"
+            android:gravity="center"
+            android:paddingBottom="25dp"
+            android:text="1"
+            android:textAlignment="center"
+            android:textColor="#4C4C4C"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toTopOf="@+id/sixBtnDeposit"
+            app:layout_constraintEnd_toStartOf="@+id/twoBtnDeposit"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/twoBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:gravity="center"
+            android:text="2"
+            android:paddingBottom="25dp"
+            android:textSize="45sp"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:fontFamily="@font/graphikmedium"
+            app:layout_constraintBottom_toTopOf="@+id/sevenBtnDeposit"
+            app:layout_constraintEnd_toStartOf="@+id/threeBtnDeposit"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/oneBtnDeposit"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/threeBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:gravity="center"
+            android:text="3"
+            android:paddingBottom="25dp"
+            android:textSize="45sp"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:fontFamily="@font/graphikmedium"
+            app:layout_constraintBottom_toTopOf="@+id/eightBtnDeposit"
+            app:layout_constraintEnd_toStartOf="@+id/fourBtnDeposit"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/twoBtnDeposit"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/fourBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:gravity="center"
+            android:text="4"
+            android:paddingBottom="25dp"
+            android:textSize="45sp"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:fontFamily="@font/graphikmedium"
+            app:layout_constraintBottom_toTopOf="@+id/nineBtnDeposit"
+            app:layout_constraintEnd_toStartOf="@+id/fiveBtnDeposit"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/threeBtnDeposit"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/fiveBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:gravity="center"
+            android:text="5"
+            android:paddingBottom="25dp"
+            android:textSize="45sp"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:fontFamily="@font/graphikmedium"
+            app:layout_constraintBottom_toTopOf="@+id/tenBtnDeposit"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/fourBtnDeposit"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/sixBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:gravity="center"
+            android:text="6"
+            android:paddingBottom="25dp"
+            android:textSize="45sp"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:fontFamily="@font/graphikmedium"
+            app:layout_constraintBottom_toTopOf="@+id/elevenBtnDeposit"
+            app:layout_constraintEnd_toStartOf="@+id/sevenBtnDeposit"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/oneBtnDeposit" />
+
+        <TextView
+            android:id="@+id/sevenBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:gravity="center"
+            android:text="7"
+            android:paddingBottom="25dp"
+            android:textSize="45sp"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:fontFamily="@font/graphikmedium"
+
+            app:layout_constraintEnd_toStartOf="@+id/eightBtnDeposit"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/sixBtnDeposit"
+
+
+            app:layout_constraintTop_toBottomOf="@+id/twoBtnDeposit" />
+
+        <TextView
+            android:id="@+id/eightBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:gravity="center"
+            android:text="8"
+            android:paddingBottom="25dp"
+            android:textSize="45sp"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:fontFamily="@font/graphikmedium"
+            app:layout_constraintBottom_toTopOf="@+id/thirteenBtnDeposit"
+            app:layout_constraintEnd_toStartOf="@+id/nineBtnDeposit"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/sevenBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/threeBtnDeposit" />
+
+        <TextView
+            android:id="@+id/nineBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:gravity="center"
+            android:text="9"
+            android:paddingBottom="25dp"
+            android:textSize="45sp"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:fontFamily="@font/graphikmedium"
+            app:layout_constraintBottom_toTopOf="@+id/fourteenBtnDeposit"
+            app:layout_constraintEnd_toStartOf="@+id/tenBtnDeposit"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/eightBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/fourBtnDeposit" />
+
+        <TextView
+            android:id="@+id/tenBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:gravity="center"
+            android:text="10"
+            android:paddingBottom="25dp"
+            android:textSize="45sp"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:fontFamily="@font/graphikmedium"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/nineBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/fiveBtnDeposit" />
+        <TextView
+            android:id="@+id/elevenBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:gravity="center"
+            android:text="11"
+            android:paddingBottom="25dp"
+            android:textSize="45sp"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:fontFamily="@font/graphikmedium"
+
+            app:layout_constraintEnd_toStartOf="@+id/sevenBtnDeposit"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/sixBtnDeposit" />
+        <TextView
+            android:id="@+id/tweleveBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:gravity="center"
+            android:text="12"
+            android:paddingBottom="25dp"
+            android:textSize="45sp"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:fontFamily="@font/graphikmedium"
+            app:layout_constraintEnd_toStartOf="@+id/thirteenBtnDeposit"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/elevenBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/sevenBtnDeposit"/>
+
+        <TextView
+            android:id="@+id/thirteenBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:gravity="center"
+            android:text="13"
+            android:paddingBottom="25dp"
+            android:textSize="45sp"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:fontFamily="@font/graphikmedium"
+
+            app:layout_constraintEnd_toStartOf="@+id/fourteenBtnDeposit"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tweleveBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/eightBtnDeposit" />
+
+        <TextView
+        android:id="@+id/fourteenBtnDeposit"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:background="@drawable/ic_available"
+        android:gravity="center"
+        android:text="14"
+        android:paddingBottom="25dp"
+        android:textSize="45sp"
+        android:textColor="#4C4C4C"
+        android:textStyle="bold"
+        android:fontFamily="@font/graphikmedium"
+
+        app:layout_constraintEnd_toStartOf="@+id/fifteenDeposit"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/thirteenBtnDeposit"
+        app:layout_constraintTop_toBottomOf="@+id/nineBtnDeposit" />
+
+        <TextView
+            android:id="@+id/fifteenDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:gravity="center"
+            android:text="15"
+            android:paddingBottom="25dp"
+            android:textSize="45sp"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:fontFamily="@font/graphikmedium"
+
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/nineBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/tenBtnDeposit" />
+
+        <TextView
+            android:id="@+id/sixteenBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:gravity="center"
+            android:text="16"
+            android:paddingBottom="25dp"
+            android:textSize="45sp"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:fontFamily="@font/graphikmedium"
+            app:layout_constraintEnd_toStartOf="@+id/sevenBtnDeposit"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/elevenBtnDeposit" />
+        <TextView
+            android:id="@+id/seventeenBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:gravity="center"
+            android:text="17"
+            android:paddingBottom="25dp"
+            android:textSize="45sp"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:fontFamily="@font/graphikmedium"
+            app:layout_constraintEnd_toStartOf="@+id/thirteenBtnDeposit"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/elevenBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/tweleveBtnDeposit"/>
+        <TextView
+            android:id="@+id/eightteenBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:gravity="center"
+            android:text="18"
+            android:paddingBottom="25dp"
+            android:textSize="45sp"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:fontFamily="@font/graphikmedium"
+            app:layout_constraintEnd_toStartOf="@+id/fourteenBtnDeposit"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tweleveBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/thirteenBtnDeposit"/>
+
+        <TextView
+            android:id="@+id/ninteenBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:fontFamily="@font/graphikmedium"
+            android:gravity="center"
+            android:paddingBottom="25dp"
+            android:text="19"
+            android:textColor="#4C4C4C"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/fifteenDeposit"
+            app:layout_constraintStart_toEndOf="@+id/thirteenBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/fourteenBtnDeposit" />
+
+        <TextView
+            android:id="@+id/twentyBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:fontFamily="@font/graphikmedium"
+            android:gravity="center"
+            android:paddingBottom="25dp"
+            android:text="20"
+            android:textColor="#4C4C4C"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/fourteenBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/fifteenDeposit" />
+
+        <TextView
+            android:id="@+id/twentyOneBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:fontFamily="@font/graphikmedium"
+            android:gravity="center"
+            android:paddingBottom="25dp"
+            android:text="21"
+            android:textColor="#4C4C4C"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/seventeenBtnDeposit"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/sixteenBtnDeposit" />
+
+        <TextView
+            android:id="@+id/twentytwoBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:fontFamily="@font/graphikmedium"
+            android:gravity="center"
+            android:paddingBottom="25dp"
+            android:text="22"
+            android:textColor="#4C4C4C"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/eightteenBtnDeposit"
+            app:layout_constraintStart_toEndOf="@+id/sixteenBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/seventeenBtnDeposit" />
+
+        <TextView
+            android:id="@+id/twentythreeBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:fontFamily="@font/graphikmedium"
+            android:gravity="center"
+            android:paddingBottom="25dp"
+            android:text="23"
+            android:textColor="#4C4C4C"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/ninteenBtnDeposit"
+            app:layout_constraintStart_toEndOf="@+id/seventeenBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/eightteenBtnDeposit" />
+
+        <TextView
+            android:id="@+id/twentyfourBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:fontFamily="@font/graphikmedium"
+            android:gravity="center"
+            android:paddingBottom="25dp"
+            android:text="24"
+            android:textColor="#4C4C4C"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/twentyBtnDeposit"
+            app:layout_constraintStart_toEndOf="@+id/eightteenBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/ninteenBtnDeposit" />
+
+        <TextView
+            android:id="@+id/twentyfiveBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:fontFamily="@font/graphikmedium"
+            android:gravity="center"
+            android:paddingBottom="25dp"
+            android:text="25"
+            android:textColor="#4C4C4C"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/ninteenBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/twentyBtnDeposit" />
+
+        <TextView
+            android:id="@+id/twentysixBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:fontFamily="@font/graphikmedium"
+            android:gravity="center"
+            android:paddingBottom="25dp"
+            android:text="26"
+            android:textColor="#4C4C4C"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/twentytwoBtnDeposit"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/twentyOneBtnDeposit" />
+
+        <TextView
+            android:id="@+id/twentysevenBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:fontFamily="@font/graphikmedium"
+            android:gravity="center"
+            android:paddingBottom="25dp"
+            android:text="27"
+            android:textColor="#4C4C4C"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/twentythreeBtnDeposit"
+            app:layout_constraintStart_toEndOf="@+id/twentyOneBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/twentytwoBtnDeposit" />
+
+        <TextView
+            android:id="@+id/twentyeightBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:fontFamily="@font/graphikmedium"
+            android:gravity="center"
+            android:paddingBottom="25dp"
+            android:text="28"
+            android:textColor="#4C4C4C"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/twentyfourBtnDeposit"
+            app:layout_constraintStart_toEndOf="@+id/twentytwoBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/twentythreeBtnDeposit" />
+
+        <TextView
+            android:id="@+id/twentynineBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:fontFamily="@font/graphikmedium"
+            android:gravity="center"
+            android:paddingBottom="25dp"
+            android:text="29"
+            android:textColor="#4C4C4C"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/twentyfiveBtnDeposit"
+            app:layout_constraintStart_toEndOf="@+id/twentythreeBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/twentyfourBtnDeposit" />
+
+        <TextView
+            android:id="@+id/thirtyBtnDeposit"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/ic_available"
+            android:fontFamily="@font/graphikmedium"
+            android:gravity="center"
+            android:paddingBottom="25dp"
+            android:text="30"
+            android:textColor="#4C4C4C"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/twentyfourBtnDeposit"
+            app:layout_constraintTop_toBottomOf="@+id/twentyfiveBtnDeposit" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#1D1D1D"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/constraintLayout">
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Powered By - "
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:fontFamily="@font/graphikregular"
+            android:layout_marginStart="200dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.75"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView41"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="EEGRAB"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:fontFamily="@font/graphikregular"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.946"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

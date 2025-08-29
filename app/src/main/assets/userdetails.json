@@ -1,0 +1,50 @@
+{
+  "success": "true",
+  "message": "Here is your details ",
+  "sapno": "EEGE13",
+  "company": [
+    {
+      "id": 1,
+      "name": "Accenture - Bangalore",
+      "slot": 1,
+      "keys": 10,
+      "settings": {
+        "multiple_selection": "on",
+        "numberofselection": 5
+      }
+    }
+  ],
+  "rfid": "0010204174",
+  "user": [
+    {
+      "id": 81,
+      "name": "Riktam basak",
+      "email": "riktam.b@eegrab.com",
+      "phone": "7736547392",
+      "sapno": "EEGE13",
+      "career_level": "",
+      "pin": "6744",
+      "isActive": 0,
+      "groupname": "",
+      "rack_available": ""
+    }
+  ],
+  "current_bookings": [
+    {
+      "locks": 6
+    },
+    {
+      "locks": 3
+    }
+  ],
+  "mybooking": [
+    {
+      "locks": 5,
+      "hid": "04B545BA1C1390"
+    },
+    {
+      "locks": 4,
+      "hid": "04B545BA1C1390"
+    }
+  ]
+}
